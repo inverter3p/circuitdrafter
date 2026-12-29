@@ -1,0 +1,3582 @@
+{
+ "name": "Control block diagrams",
+ "examples": [
+  {
+   "category": "Control block diagrams",
+   "name": "Open-loop system",
+   "elements": [
+    {
+     "type": "cb_block",
+     "x": 200,
+     "y": 200,
+     "id": 1,
+     "tex": "G(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 60,
+      "y": 200
+     },
+     "end": {
+      "x": 160,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 60,
+       "y": 200
+      },
+      {
+       "x": 160,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 2
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 240,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 340,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 240,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 1
+      },
+      {
+       "x": 340,
+       "y": 200
+      }
+     ],
+     "id": 3
+    },
+    {
+     "type": "text",
+     "text": "R(s)",
+     "x": 90,
+     "y": 184,
+     "id": 4
+    },
+    {
+     "type": "text",
+     "text": "C(s)",
+     "x": 310,
+     "y": 184,
+     "id": 5
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "Unity negative feedback",
+   "elements": [
+    {
+     "type": "cb_sum",
+     "x": 160,
+     "y": 200,
+     "id": 1,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 60,
+      "y": 200
+     },
+     "end": {
+      "x": 150,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 60,
+       "y": 200
+      },
+      {
+       "x": 150,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 2
+    },
+    {
+     "type": "cb_block",
+     "x": 280,
+     "y": 200,
+     "id": 3,
+     "tex": "G(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 170,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 240,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 170,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 1
+      },
+      {
+       "x": 240,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 4
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 320,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 440,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 320,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 440,
+       "y": 200
+      }
+     ],
+     "id": 5
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 380,
+      "y": 200
+     },
+     "end": {
+      "x": 160,
+      "y": 210,
+      "ownerId": 1,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 380,
+       "y": 200
+      },
+      {
+       "x": 380,
+       "y": 300
+      },
+      {
+       "x": 160,
+       "y": 300
+      },
+      {
+       "x": 160,
+       "y": 210,
+       "ownerId": 1,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 6
+    },
+    {
+     "type": "text",
+     "text": "R(s)",
+     "x": 90,
+     "y": 184,
+     "id": 7
+    },
+    {
+     "type": "text",
+     "text": "E(s)",
+     "x": 205,
+     "y": 184,
+     "id": 8
+    },
+    {
+     "type": "text",
+     "text": "C(s)",
+     "x": 415,
+     "y": 184,
+     "id": 9
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "Negative feedback with H(s)",
+   "elements": [
+    {
+     "type": "cb_sum",
+     "x": 160,
+     "y": 200,
+     "id": 1,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 60,
+      "y": 200
+     },
+     "end": {
+      "x": 150,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 60,
+       "y": 200
+      },
+      {
+       "x": 150,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 2
+    },
+    {
+     "type": "cb_block",
+     "x": 280,
+     "y": 200,
+     "id": 3,
+     "tex": "G(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 170,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 240,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 170,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 1
+      },
+      {
+       "x": 240,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 4
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 320,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 440,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 320,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 440,
+       "y": 200
+      }
+     ],
+     "id": 5
+    },
+    {
+     "type": "cb_block",
+     "x": 280,
+     "y": 300,
+     "flipH": true,
+     "id": 6,
+     "tex": "H(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 380,
+      "y": 200
+     },
+     "end": {
+      "x": 320,
+      "y": 300,
+      "ownerId": 6,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 380,
+       "y": 200
+      },
+      {
+       "x": 380,
+       "y": 300
+      },
+      {
+       "x": 320,
+       "y": 300,
+       "ownerId": 6,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 7
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 240,
+      "y": 300,
+      "ownerId": 6,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 160,
+      "y": 210,
+      "ownerId": 1,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 240,
+       "y": 300,
+       "ownerId": 6,
+       "terminalIndex": 1
+      },
+      {
+       "x": 160,
+       "y": 300
+      },
+      {
+       "x": 160,
+       "y": 210,
+       "ownerId": 1,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 8
+    },
+    {
+     "type": "text",
+     "text": "R(s)",
+     "x": 90,
+     "y": 184,
+     "id": 9
+    },
+    {
+     "type": "text",
+     "text": "E(s)",
+     "x": 205,
+     "y": 184,
+     "id": 10
+    },
+    {
+     "type": "text",
+     "text": "C(s)",
+     "x": 415,
+     "y": 184,
+     "id": 11
+    },
+    {
+     "type": "text",
+     "text": "B(s)",
+     "x": 190,
+     "y": 284,
+     "id": 12
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "Cascade (series) blocks",
+   "elements": [
+    {
+     "type": "cb_block",
+     "x": 180,
+     "y": 200,
+     "id": 1,
+     "tex": "G_1(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 60,
+      "y": 200
+     },
+     "end": {
+      "x": 140,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 60,
+       "y": 200
+      },
+      {
+       "x": 140,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 2
+    },
+    {
+     "type": "cb_block",
+     "x": 340,
+     "y": 200,
+     "id": 3,
+     "tex": "G_2(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 220,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 300,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 220,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 1
+      },
+      {
+       "x": 300,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 4
+    },
+    {
+     "type": "cb_block",
+     "x": 500,
+     "y": 200,
+     "id": 5,
+     "tex": "G_3(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 380,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 460,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 380,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 460,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 6
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 540,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 640,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 540,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 1
+      },
+      {
+       "x": 640,
+       "y": 200
+      }
+     ],
+     "id": 7
+    },
+    {
+     "type": "text",
+     "text": "R(s)",
+     "x": 90,
+     "y": 184,
+     "id": 8
+    },
+    {
+     "type": "text",
+     "text": "C(s)",
+     "x": 610,
+     "y": 184,
+     "id": 9
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "Parallel blocks",
+   "elements": [
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 60,
+      "y": 200
+     },
+     "end": {
+      "x": 120,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 60,
+       "y": 200
+      },
+      {
+       "x": 120,
+       "y": 200
+      }
+     ],
+     "id": 1
+    },
+    {
+     "type": "cb_block",
+     "x": 220,
+     "y": 120,
+     "id": 2,
+     "tex": "G_1(s)"
+    },
+    {
+     "type": "cb_block",
+     "x": 220,
+     "y": 280,
+     "id": 3,
+     "tex": "G_2(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 120,
+      "y": 200
+     },
+     "end": {
+      "x": 180,
+      "y": 120,
+      "ownerId": 2,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 120,
+       "y": 200
+      },
+      {
+       "x": 120,
+       "y": 120
+      },
+      {
+       "x": 180,
+       "y": 120,
+       "ownerId": 2,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 4
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 120,
+      "y": 200
+     },
+     "end": {
+      "x": 180,
+      "y": 280,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 120,
+       "y": 200
+      },
+      {
+       "x": 120,
+       "y": 280
+      },
+      {
+       "x": 180,
+       "y": 280,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 5
+    },
+    {
+     "type": "cb_sum",
+     "x": 340,
+     "y": 200,
+     "id": 6,
+     "sl": "",
+     "st": "+",
+     "sb": "+"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 260,
+      "y": 120,
+      "ownerId": 2,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 340,
+      "y": 190,
+      "ownerId": 6,
+      "terminalIndex": 2
+     },
+     "points": [
+      {
+       "x": 260,
+       "y": 120,
+       "ownerId": 2,
+       "terminalIndex": 1
+      },
+      {
+       "x": 340,
+       "y": 120
+      },
+      {
+       "x": 340,
+       "y": 190,
+       "ownerId": 6,
+       "terminalIndex": 2
+      }
+     ],
+     "id": 7
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 260,
+      "y": 280,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 340,
+      "y": 210,
+      "ownerId": 6,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 260,
+       "y": 280,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 340,
+       "y": 280
+      },
+      {
+       "x": 340,
+       "y": 210,
+       "ownerId": 6,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 8
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 350,
+      "y": 200,
+      "ownerId": 6,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 450,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 350,
+       "y": 200,
+       "ownerId": 6,
+       "terminalIndex": 1
+      },
+      {
+       "x": 450,
+       "y": 200
+      }
+     ],
+     "id": 9
+    },
+    {
+     "type": "text",
+     "text": "R(s)",
+     "x": 85,
+     "y": 184,
+     "id": 10
+    },
+    {
+     "type": "text",
+     "text": "C(s)",
+     "x": 420,
+     "y": 184,
+     "id": 11
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "PID controller (parallel form)",
+   "elements": [
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 60,
+      "y": 200
+     },
+     "end": {
+      "x": 120,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 60,
+       "y": 200
+      },
+      {
+       "x": 120,
+       "y": 200
+      }
+     ],
+     "id": 1
+    },
+    {
+     "type": "cb_block",
+     "x": 220,
+     "y": 100,
+     "id": 2,
+     "tex": "K_p"
+    },
+    {
+     "type": "cb_block",
+     "x": 220,
+     "y": 200,
+     "id": 3,
+     "tex": "\\frac{K_i}{s}"
+    },
+    {
+     "type": "cb_block",
+     "x": 220,
+     "y": 300,
+     "id": 4,
+     "tex": "K_d\\, s"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 120,
+      "y": 200
+     },
+     "end": {
+      "x": 180,
+      "y": 100,
+      "ownerId": 2,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 120,
+       "y": 200
+      },
+      {
+       "x": 120,
+       "y": 100
+      },
+      {
+       "x": 180,
+       "y": 100,
+       "ownerId": 2,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 5
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 120,
+      "y": 200
+     },
+     "end": {
+      "x": 180,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 120,
+       "y": 200
+      },
+      {
+       "x": 180,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 6
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 120,
+      "y": 200
+     },
+     "end": {
+      "x": 180,
+      "y": 300,
+      "ownerId": 4,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 120,
+       "y": 200
+      },
+      {
+       "x": 120,
+       "y": 300
+      },
+      {
+       "x": 180,
+       "y": 300,
+       "ownerId": 4,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 7
+    },
+    {
+     "type": "cb_sum",
+     "x": 340,
+     "y": 200,
+     "id": 8,
+     "sl": "+",
+     "st": "+",
+     "sb": "+"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 260,
+      "y": 100,
+      "ownerId": 2,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 340,
+      "y": 190,
+      "ownerId": 8,
+      "terminalIndex": 2
+     },
+     "points": [
+      {
+       "x": 260,
+       "y": 100,
+       "ownerId": 2,
+       "terminalIndex": 1
+      },
+      {
+       "x": 340,
+       "y": 100
+      },
+      {
+       "x": 340,
+       "y": 190,
+       "ownerId": 8,
+       "terminalIndex": 2
+      }
+     ],
+     "id": 9
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 260,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 330,
+      "y": 200,
+      "ownerId": 8,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 260,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 330,
+       "y": 200,
+       "ownerId": 8,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 10
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 260,
+      "y": 300,
+      "ownerId": 4,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 340,
+      "y": 210,
+      "ownerId": 8,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 260,
+       "y": 300,
+       "ownerId": 4,
+       "terminalIndex": 1
+      },
+      {
+       "x": 340,
+       "y": 300
+      },
+      {
+       "x": 340,
+       "y": 210,
+       "ownerId": 8,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 11
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 350,
+      "y": 200,
+      "ownerId": 8,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 450,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 350,
+       "y": 200,
+       "ownerId": 8,
+       "terminalIndex": 1
+      },
+      {
+       "x": 450,
+       "y": 200
+      }
+     ],
+     "id": 12
+    },
+    {
+     "type": "text",
+     "text": "E(s)",
+     "x": 85,
+     "y": 184,
+     "id": 13
+    },
+    {
+     "type": "text",
+     "text": "U(s)",
+     "x": 420,
+     "y": 184,
+     "id": 14
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "Controller, plant and sensor",
+   "elements": [
+    {
+     "type": "cb_sum",
+     "x": 160,
+     "y": 200,
+     "id": 1,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 60,
+      "y": 200
+     },
+     "end": {
+      "x": 150,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 60,
+       "y": 200
+      },
+      {
+       "x": 150,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 2
+    },
+    {
+     "type": "cb_block",
+     "x": 280,
+     "y": 200,
+     "id": 3,
+     "tex": "G_c(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 170,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 240,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 170,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 1
+      },
+      {
+       "x": 240,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 4
+    },
+    {
+     "type": "cb_block",
+     "x": 440,
+     "y": 200,
+     "id": 5,
+     "tex": "G_p(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 320,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 400,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 320,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 400,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 6
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 480,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 600,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 480,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 1
+      },
+      {
+       "x": 600,
+       "y": 200
+      }
+     ],
+     "id": 7
+    },
+    {
+     "type": "cb_block",
+     "x": 440,
+     "y": 300,
+     "flipH": true,
+     "id": 8,
+     "tex": "H(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 540,
+      "y": 200
+     },
+     "end": {
+      "x": 480,
+      "y": 300,
+      "ownerId": 8,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 540,
+       "y": 200
+      },
+      {
+       "x": 540,
+       "y": 300
+      },
+      {
+       "x": 480,
+       "y": 300,
+       "ownerId": 8,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 9
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 400,
+      "y": 300,
+      "ownerId": 8,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 160,
+      "y": 210,
+      "ownerId": 1,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 400,
+       "y": 300,
+       "ownerId": 8,
+       "terminalIndex": 1
+      },
+      {
+       "x": 160,
+       "y": 300
+      },
+      {
+       "x": 160,
+       "y": 210,
+       "ownerId": 1,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 10
+    },
+    {
+     "type": "text",
+     "text": "R(s)",
+     "x": 90,
+     "y": 184,
+     "id": 11
+    },
+    {
+     "type": "text",
+     "text": "E(s)",
+     "x": 205,
+     "y": 184,
+     "id": 12
+    },
+    {
+     "type": "text",
+     "text": "U(s)",
+     "x": 360,
+     "y": 184,
+     "id": 13
+    },
+    {
+     "type": "text",
+     "text": "C(s)",
+     "x": 575,
+     "y": 184,
+     "id": 14
+    },
+    {
+     "type": "text",
+     "text": "Y_m(s)",
+     "x": 350,
+     "y": 284,
+     "id": 15
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "Feedback loop with disturbance input",
+   "elements": [
+    {
+     "type": "cb_sum",
+     "x": 160,
+     "y": 200,
+     "id": 1,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 60,
+      "y": 200
+     },
+     "end": {
+      "x": 150,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 60,
+       "y": 200
+      },
+      {
+       "x": 150,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 2
+    },
+    {
+     "type": "cb_block",
+     "x": 280,
+     "y": 200,
+     "id": 3,
+     "tex": "G_1(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 170,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 240,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 170,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 1
+      },
+      {
+       "x": 240,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 4
+    },
+    {
+     "type": "cb_sum",
+     "x": 400,
+     "y": 200,
+     "id": 5,
+     "sl": "+",
+     "st": "+",
+     "sb": ""
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 320,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 390,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 320,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 390,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 6
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 400,
+      "y": 100
+     },
+     "end": {
+      "x": 400,
+      "y": 190,
+      "ownerId": 5,
+      "terminalIndex": 2
+     },
+     "points": [
+      {
+       "x": 400,
+       "y": 100
+      },
+      {
+       "x": 400,
+       "y": 190,
+       "ownerId": 5,
+       "terminalIndex": 2
+      }
+     ],
+     "id": 7
+    },
+    {
+     "type": "cb_block",
+     "x": 510,
+     "y": 200,
+     "id": 8,
+     "tex": "G_2(s)"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 410,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 470,
+      "y": 200,
+      "ownerId": 8,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 410,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 1
+      },
+      {
+       "x": 470,
+       "y": 200,
+       "ownerId": 8,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 9
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 550,
+      "y": 200,
+      "ownerId": 8,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 670,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 550,
+       "y": 200,
+       "ownerId": 8,
+       "terminalIndex": 1
+      },
+      {
+       "x": 670,
+       "y": 200
+      }
+     ],
+     "id": 10
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 610,
+      "y": 200
+     },
+     "end": {
+      "x": 160,
+      "y": 210,
+      "ownerId": 1,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 610,
+       "y": 200
+      },
+      {
+       "x": 610,
+       "y": 300
+      },
+      {
+       "x": 160,
+       "y": 300
+      },
+      {
+       "x": 160,
+       "y": 210,
+       "ownerId": 1,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 11
+    },
+    {
+     "type": "text",
+     "text": "R(s)",
+     "x": 90,
+     "y": 184,
+     "id": 12
+    },
+    {
+     "type": "text",
+     "text": "D(s)",
+     "x": 424,
+     "y": 104,
+     "id": 13
+    },
+    {
+     "type": "text",
+     "text": "C(s)",
+     "x": 645,
+     "y": 184,
+     "id": 14
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "DC motor drive: cascaded speed and current loops",
+   "elements": [
+    {
+     "type": "cb_sum",
+     "x": 140,
+     "y": 200,
+     "id": 1,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 40,
+      "y": 200
+     },
+     "end": {
+      "x": 130,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 40,
+       "y": 200
+      },
+      {
+       "x": 130,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 2
+    },
+    {
+     "type": "cb_block",
+     "x": 260,
+     "y": 200,
+     "id": 3,
+     "tex": "K_{p\\omega} + \\frac{K_{i\\omega}}{s}"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 150,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 200,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 150,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 1
+      },
+      {
+       "x": 200,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 4
+    },
+    {
+     "type": "cb_sum",
+     "x": 400,
+     "y": 200,
+     "id": 5,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 320,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 390,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 320,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 390,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 6
+    },
+    {
+     "type": "cb_block",
+     "x": 510,
+     "y": 200,
+     "id": 7,
+     "tex": "K_{pi} + \\frac{K_{ii}}{s}"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 410,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 450,
+      "y": 200,
+      "ownerId": 7,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 410,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 1
+      },
+      {
+       "x": 450,
+       "y": 200,
+       "ownerId": 7,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 8
+    },
+    {
+     "type": "cb_block",
+     "x": 690,
+     "y": 200,
+     "id": 9,
+     "tex": "\\frac{K_c}{1 + sT_c}"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 570,
+      "y": 200,
+      "ownerId": 7,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 630,
+      "y": 200,
+      "ownerId": 9,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 570,
+       "y": 200,
+       "ownerId": 7,
+       "terminalIndex": 1
+      },
+      {
+       "x": 630,
+       "y": 200,
+       "ownerId": 9,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 10
+    },
+    {
+     "type": "cb_sum",
+     "x": 810,
+     "y": 200,
+     "id": 11,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 750,
+      "y": 200,
+      "ownerId": 9,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 800,
+      "y": 200,
+      "ownerId": 11,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 750,
+       "y": 200,
+       "ownerId": 9,
+       "terminalIndex": 1
+      },
+      {
+       "x": 800,
+       "y": 200,
+       "ownerId": 11,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 12
+    },
+    {
+     "type": "cb_block",
+     "x": 920,
+     "y": 200,
+     "id": 13,
+     "tex": "\\frac{1}{L_a s + R_a}"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 820,
+      "y": 200,
+      "ownerId": 11,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 860,
+      "y": 200,
+      "ownerId": 13,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 820,
+       "y": 200,
+       "ownerId": 11,
+       "terminalIndex": 1
+      },
+      {
+       "x": 860,
+       "y": 200,
+       "ownerId": 13,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 14
+    },
+    {
+     "type": "cb_block",
+     "x": 1120,
+     "y": 200,
+     "id": 15,
+     "tex": "K_t"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 980,
+      "y": 200,
+      "ownerId": 13,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 1080,
+      "y": 200,
+      "ownerId": 15,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 980,
+       "y": 200,
+       "ownerId": 13,
+       "terminalIndex": 1
+      },
+      {
+       "x": 1080,
+       "y": 200,
+       "ownerId": 15,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 16
+    },
+    {
+     "type": "cb_sum",
+     "x": 1220,
+     "y": 200,
+     "id": 17,
+     "sl": "+",
+     "st": "\u2212",
+     "sb": ""
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1160,
+      "y": 200,
+      "ownerId": 15,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 1210,
+      "y": 200,
+      "ownerId": 17,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 1160,
+       "y": 200,
+       "ownerId": 15,
+       "terminalIndex": 1
+      },
+      {
+       "x": 1210,
+       "y": 200,
+       "ownerId": 17,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 18
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1220,
+      "y": 100
+     },
+     "end": {
+      "x": 1220,
+      "y": 190,
+      "ownerId": 17,
+      "terminalIndex": 2
+     },
+     "points": [
+      {
+       "x": 1220,
+       "y": 100
+      },
+      {
+       "x": 1220,
+       "y": 190,
+       "ownerId": 17,
+       "terminalIndex": 2
+      }
+     ],
+     "id": 19
+    },
+    {
+     "type": "cb_block",
+     "x": 1330,
+     "y": 200,
+     "id": 20,
+     "tex": "\\frac{1}{J s + B}"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1230,
+      "y": 200,
+      "ownerId": 17,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 1270,
+      "y": 200,
+      "ownerId": 20,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 1230,
+       "y": 200,
+       "ownerId": 17,
+       "terminalIndex": 1
+      },
+      {
+       "x": 1270,
+       "y": 200,
+       "ownerId": 20,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 21
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1390,
+      "y": 200,
+      "ownerId": 20,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 1550,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 1390,
+       "y": 200,
+       "ownerId": 20,
+       "terminalIndex": 1
+      },
+      {
+       "x": 1550,
+       "y": 200
+      }
+     ],
+     "id": 22
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1020,
+      "y": 200
+     },
+     "end": {
+      "x": 400,
+      "y": 210,
+      "ownerId": 5,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 1020,
+       "y": 200
+      },
+      {
+       "x": 1020,
+       "y": 300
+      },
+      {
+       "x": 400,
+       "y": 300
+      },
+      {
+       "x": 400,
+       "y": 210,
+       "ownerId": 5,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 23
+    },
+    {
+     "type": "cb_block",
+     "x": 1370,
+     "y": 380,
+     "flipH": true,
+     "id": 24,
+     "tex": "K_b"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1450,
+      "y": 200
+     },
+     "end": {
+      "x": 1410,
+      "y": 380,
+      "ownerId": 24,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 1450,
+       "y": 200
+      },
+      {
+       "x": 1450,
+       "y": 380
+      },
+      {
+       "x": 1410,
+       "y": 380,
+       "ownerId": 24,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 25
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1330,
+      "y": 380,
+      "ownerId": 24,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 810,
+      "y": 210,
+      "ownerId": 11,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 1330,
+       "y": 380,
+       "ownerId": 24,
+       "terminalIndex": 1
+      },
+      {
+       "x": 810,
+       "y": 380
+      },
+      {
+       "x": 810,
+       "y": 210,
+       "ownerId": 11,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 26
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1490,
+      "y": 200
+     },
+     "end": {
+      "x": 140,
+      "y": 210,
+      "ownerId": 1,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 1490,
+       "y": 200
+      },
+      {
+       "x": 1490,
+       "y": 460
+      },
+      {
+       "x": 140,
+       "y": 460
+      },
+      {
+       "x": 140,
+       "y": 210,
+       "ownerId": 1,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 27
+    },
+    {
+     "type": "text",
+     "text": "\\omega^*",
+     "x": 70,
+     "y": 184,
+     "id": 28
+    },
+    {
+     "type": "text",
+     "text": "i_a^*",
+     "x": 370,
+     "y": 184,
+     "id": 29
+    },
+    {
+     "type": "text",
+     "text": "i_a",
+     "x": 1022,
+     "y": 184,
+     "id": 30
+    },
+    {
+     "type": "text",
+     "text": "T_L",
+     "x": 1202,
+     "y": 96,
+     "id": 31
+    },
+    {
+     "type": "text",
+     "text": "\\omega",
+     "x": 1520,
+     "y": 184,
+     "id": 32
+    },
+    {
+     "type": "text",
+     "text": "v_a",
+     "x": 780,
+     "y": 184,
+     "id": 33
+    },
+    {
+     "type": "text",
+     "text": "e_a",
+     "x": 832,
+     "y": 330,
+     "id": 34
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "PMSM drive: cascaded speed and dq current loops (FOC)",
+   "elements": [
+    {
+     "type": "cb_sum",
+     "x": 140,
+     "y": 200,
+     "id": 1,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 40,
+      "y": 200
+     },
+     "end": {
+      "x": 130,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 40,
+       "y": 200
+      },
+      {
+       "x": 130,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 2
+    },
+    {
+     "type": "cb_block",
+     "x": 260,
+     "y": 200,
+     "id": 3,
+     "tex": "K_{p\\omega} + \\frac{K_{i\\omega}}{s}",
+     "fillShade": "blue",
+     "color": "blue"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 150,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 200,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 150,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 1
+      },
+      {
+       "x": 200,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 4
+    },
+    {
+     "type": "cb_sum",
+     "x": 400,
+     "y": 200,
+     "id": 5,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 320,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 390,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 320,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 390,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 6
+    },
+    {
+     "type": "cb_block",
+     "x": 510,
+     "y": 200,
+     "id": 7,
+     "tex": "K_{pq} + \\frac{K_{iq}}{s}",
+     "fillShade": "blue",
+     "color": "blue"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 410,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 450,
+      "y": 200,
+      "ownerId": 7,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 410,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 1
+      },
+      {
+       "x": 450,
+       "y": 200,
+       "ownerId": 7,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 8
+    },
+    {
+     "type": "cb_block",
+     "x": 690,
+     "y": 200,
+     "id": 9,
+     "tex": "\\frac{1}{1 + sT_s}",
+     "fillShade": "orange",
+     "color": "orange"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 570,
+      "y": 200,
+      "ownerId": 7,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 630,
+      "y": 200,
+      "ownerId": 9,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 570,
+       "y": 200,
+       "ownerId": 7,
+       "terminalIndex": 1
+      },
+      {
+       "x": 630,
+       "y": 200,
+       "ownerId": 9,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 10
+    },
+    {
+     "type": "cb_sum",
+     "x": 810,
+     "y": 200,
+     "id": 11,
+     "sl": "+",
+     "st": "\u2212",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 750,
+      "y": 200,
+      "ownerId": 9,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 800,
+      "y": 200,
+      "ownerId": 11,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 750,
+       "y": 200,
+       "ownerId": 9,
+       "terminalIndex": 1
+      },
+      {
+       "x": 800,
+       "y": 200,
+       "ownerId": 11,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 12
+    },
+    {
+     "type": "cb_block",
+     "x": 920,
+     "y": 200,
+     "id": 13,
+     "tex": "\\frac{1}{L_q s + R_s}",
+     "fillShade": "grey"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 820,
+      "y": 200,
+      "ownerId": 11,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 860,
+      "y": 200,
+      "ownerId": 13,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 820,
+       "y": 200,
+       "ownerId": 11,
+       "terminalIndex": 1
+      },
+      {
+       "x": 860,
+       "y": 200,
+       "ownerId": 13,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 14
+    },
+    {
+     "type": "cb_block",
+     "x": 1120,
+     "y": 200,
+     "id": 15,
+     "tex": "\\frac{3}{2} p \\psi_f",
+     "fillShade": "grey"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 980,
+      "y": 200,
+      "ownerId": 13,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 1080,
+      "y": 200,
+      "ownerId": 15,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 980,
+       "y": 200,
+       "ownerId": 13,
+       "terminalIndex": 1
+      },
+      {
+       "x": 1080,
+       "y": 200,
+       "ownerId": 15,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 16
+    },
+    {
+     "type": "cb_sum",
+     "x": 1220,
+     "y": 200,
+     "id": 17,
+     "sl": "+",
+     "st": "\u2212",
+     "sb": ""
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1160,
+      "y": 200,
+      "ownerId": 15,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 1210,
+      "y": 200,
+      "ownerId": 17,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 1160,
+       "y": 200,
+       "ownerId": 15,
+       "terminalIndex": 1
+      },
+      {
+       "x": 1210,
+       "y": 200,
+       "ownerId": 17,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 18
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1220,
+      "y": 100
+     },
+     "end": {
+      "x": 1220,
+      "y": 190,
+      "ownerId": 17,
+      "terminalIndex": 2
+     },
+     "points": [
+      {
+       "x": 1220,
+       "y": 100
+      },
+      {
+       "x": 1220,
+       "y": 190,
+       "ownerId": 17,
+       "terminalIndex": 2
+      }
+     ],
+     "id": 19
+    },
+    {
+     "type": "cb_block",
+     "x": 1330,
+     "y": 200,
+     "id": 20,
+     "tex": "\\frac{1}{J s + B}",
+     "fillShade": "grey"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1230,
+      "y": 200,
+      "ownerId": 17,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 1270,
+      "y": 200,
+      "ownerId": 20,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 1230,
+       "y": 200,
+       "ownerId": 17,
+       "terminalIndex": 1
+      },
+      {
+       "x": 1270,
+       "y": 200,
+       "ownerId": 20,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 21
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1390,
+      "y": 200,
+      "ownerId": 20,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 1550,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 1390,
+       "y": 200,
+       "ownerId": 20,
+       "terminalIndex": 1
+      },
+      {
+       "x": 1550,
+       "y": 200
+      }
+     ],
+     "id": 22
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 810,
+      "y": 100
+     },
+     "end": {
+      "x": 810,
+      "y": 190,
+      "ownerId": 11,
+      "terminalIndex": 2
+     },
+     "points": [
+      {
+       "x": 810,
+       "y": 100
+      },
+      {
+       "x": 810,
+       "y": 190,
+       "ownerId": 11,
+       "terminalIndex": 2
+      }
+     ],
+     "id": 23
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1020,
+      "y": 200
+     },
+     "end": {
+      "x": 400,
+      "y": 210,
+      "ownerId": 5,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 1020,
+       "y": 200
+      },
+      {
+       "x": 1020,
+       "y": 300
+      },
+      {
+       "x": 400,
+       "y": 300
+      },
+      {
+       "x": 400,
+       "y": 210,
+       "ownerId": 5,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 24
+    },
+    {
+     "type": "cb_block",
+     "x": 1370,
+     "y": 380,
+     "flipH": true,
+     "id": 25,
+     "tex": "p \\psi_f",
+     "fillShade": "grey"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1450,
+      "y": 200
+     },
+     "end": {
+      "x": 1410,
+      "y": 380,
+      "ownerId": 25,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 1450,
+       "y": 200
+      },
+      {
+       "x": 1450,
+       "y": 380
+      },
+      {
+       "x": 1410,
+       "y": 380,
+       "ownerId": 25,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 26
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1330,
+      "y": 380,
+      "ownerId": 25,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 810,
+      "y": 210,
+      "ownerId": 11,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 1330,
+       "y": 380,
+       "ownerId": 25,
+       "terminalIndex": 1
+      },
+      {
+       "x": 810,
+       "y": 380
+      },
+      {
+       "x": 810,
+       "y": 210,
+       "ownerId": 11,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 27
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1490,
+      "y": 200
+     },
+     "end": {
+      "x": 140,
+      "y": 210,
+      "ownerId": 1,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 1490,
+       "y": 200
+      },
+      {
+       "x": 1490,
+       "y": 460
+      },
+      {
+       "x": 140,
+       "y": 460
+      },
+      {
+       "x": 140,
+       "y": 210,
+       "ownerId": 1,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 28
+    },
+    {
+     "type": "text",
+     "text": "\\omega_m^*",
+     "x": 70,
+     "y": 184,
+     "id": 29
+    },
+    {
+     "type": "text",
+     "text": "i_q^*",
+     "x": 370,
+     "y": 184,
+     "id": 30
+    },
+    {
+     "type": "text",
+     "text": "v_q",
+     "x": 780,
+     "y": 184,
+     "id": 31
+    },
+    {
+     "type": "text",
+     "text": "i_q",
+     "x": 1034,
+     "y": 184,
+     "id": 32
+    },
+    {
+     "type": "text",
+     "text": "T_e",
+     "x": 1180,
+     "y": 184,
+     "id": 33
+    },
+    {
+     "type": "text",
+     "text": "T_L",
+     "x": 1202,
+     "y": 96,
+     "id": 34
+    },
+    {
+     "type": "text",
+     "text": "\\omega_m",
+     "x": 1520,
+     "y": 184,
+     "id": 35
+    },
+    {
+     "type": "text",
+     "text": "\\omega_e L_d i_d",
+     "x": 856,
+     "y": 104,
+     "id": 36
+    },
+    {
+     "type": "text",
+     "text": "\\omega_e \\psi_f",
+     "x": 840,
+     "y": 340,
+     "id": 37
+    },
+    {
+     "type": "cb_sum",
+     "x": 400,
+     "y": 600,
+     "id": 38,
+     "sl": "+",
+     "st": "",
+     "sb": "\u2212"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 300,
+      "y": 600
+     },
+     "end": {
+      "x": 390,
+      "y": 600,
+      "ownerId": 38,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 300,
+       "y": 600
+      },
+      {
+       "x": 390,
+       "y": 600,
+       "ownerId": 38,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 39
+    },
+    {
+     "type": "cb_block",
+     "x": 510,
+     "y": 600,
+     "id": 40,
+     "tex": "K_{pd} + \\frac{K_{id}}{s}",
+     "fillShade": "blue",
+     "color": "blue"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 410,
+      "y": 600,
+      "ownerId": 38,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 450,
+      "y": 600,
+      "ownerId": 40,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 410,
+       "y": 600,
+       "ownerId": 38,
+       "terminalIndex": 1
+      },
+      {
+       "x": 450,
+       "y": 600,
+       "ownerId": 40,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 41
+    },
+    {
+     "type": "cb_block",
+     "x": 690,
+     "y": 600,
+     "id": 42,
+     "tex": "\\frac{1}{1 + sT_s}",
+     "fillShade": "orange",
+     "color": "orange"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 570,
+      "y": 600,
+      "ownerId": 40,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 630,
+      "y": 600,
+      "ownerId": 42,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 570,
+       "y": 600,
+       "ownerId": 40,
+       "terminalIndex": 1
+      },
+      {
+       "x": 630,
+       "y": 600,
+       "ownerId": 42,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 43
+    },
+    {
+     "type": "cb_sum",
+     "x": 810,
+     "y": 600,
+     "id": 44,
+     "sl": "+",
+     "st": "+",
+     "sb": ""
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 750,
+      "y": 600,
+      "ownerId": 42,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 800,
+      "y": 600,
+      "ownerId": 44,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 750,
+       "y": 600,
+       "ownerId": 42,
+       "terminalIndex": 1
+      },
+      {
+       "x": 800,
+       "y": 600,
+       "ownerId": 44,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 45
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 810,
+      "y": 500
+     },
+     "end": {
+      "x": 810,
+      "y": 590,
+      "ownerId": 44,
+      "terminalIndex": 2
+     },
+     "points": [
+      {
+       "x": 810,
+       "y": 500
+      },
+      {
+       "x": 810,
+       "y": 590,
+       "ownerId": 44,
+       "terminalIndex": 2
+      }
+     ],
+     "id": 46
+    },
+    {
+     "type": "cb_block",
+     "x": 920,
+     "y": 600,
+     "id": 47,
+     "tex": "\\frac{1}{L_d s + R_s}",
+     "fillShade": "grey"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 820,
+      "y": 600,
+      "ownerId": 44,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 860,
+      "y": 600,
+      "ownerId": 47,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 820,
+       "y": 600,
+       "ownerId": 44,
+       "terminalIndex": 1
+      },
+      {
+       "x": 860,
+       "y": 600,
+       "ownerId": 47,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 48
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 980,
+      "y": 600,
+      "ownerId": 47,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 1100,
+      "y": 600
+     },
+     "points": [
+      {
+       "x": 980,
+       "y": 600,
+       "ownerId": 47,
+       "terminalIndex": 1
+      },
+      {
+       "x": 1100,
+       "y": 600
+      }
+     ],
+     "id": 49
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 1020,
+      "y": 600
+     },
+     "end": {
+      "x": 400,
+      "y": 610,
+      "ownerId": 38,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 1020,
+       "y": 600
+      },
+      {
+       "x": 1020,
+       "y": 700
+      },
+      {
+       "x": 400,
+       "y": 700
+      },
+      {
+       "x": 400,
+       "y": 610,
+       "ownerId": 38,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 50
+    },
+    {
+     "type": "text",
+     "text": "i_d^* = 0",
+     "x": 320,
+     "y": 584,
+     "id": 51
+    },
+    {
+     "type": "text",
+     "text": "v_d",
+     "x": 780,
+     "y": 584,
+     "id": 52
+    },
+    {
+     "type": "text",
+     "text": "i_d",
+     "x": 1060,
+     "y": 584,
+     "id": 53
+    },
+    {
+     "type": "text",
+     "text": "\\omega_e L_q i_q",
+     "x": 856,
+     "y": 504,
+     "id": 54
+    },
+    {
+     "type": "text",
+     "text": "Controllers (blue), inverter (orange), PMSM model in dq frame (grey).",
+     "x": 300,
+     "y": 750,
+     "isItalic": false,
+     "id": 55
+    }
+   ]
+  },
+  {
+   "category": "Control block diagrams",
+   "name": "State-space model",
+   "elements": [
+    {
+     "type": "cb_block",
+     "x": 160,
+     "y": 200,
+     "id": 1,
+     "tex": "\\mathbf{B}"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 40,
+      "y": 200
+     },
+     "end": {
+      "x": 120,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 40,
+       "y": 200
+      },
+      {
+       "x": 120,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 2
+    },
+    {
+     "type": "cb_sum",
+     "x": 260,
+     "y": 200,
+     "id": 3,
+     "sl": "+",
+     "st": "",
+     "sb": "+"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 200,
+      "y": 200,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 250,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 200,
+       "y": 200,
+       "ownerId": 1,
+       "terminalIndex": 1
+      },
+      {
+       "x": 250,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 4
+    },
+    {
+     "type": "cb_int",
+     "x": 350,
+     "y": 200,
+     "id": 5,
+     "tex": "\\frac{1}{s}"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 270,
+      "y": 200,
+      "ownerId": 3,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 310,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 270,
+       "y": 200,
+       "ownerId": 3,
+       "terminalIndex": 1
+      },
+      {
+       "x": 310,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 6
+    },
+    {
+     "type": "cb_block",
+     "x": 530,
+     "y": 200,
+     "id": 7,
+     "tex": "\\mathbf{C}"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 390,
+      "y": 200,
+      "ownerId": 5,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 490,
+      "y": 200,
+      "ownerId": 7,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 390,
+       "y": 200,
+       "ownerId": 5,
+       "terminalIndex": 1
+      },
+      {
+       "x": 490,
+       "y": 200,
+       "ownerId": 7,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 8
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 570,
+      "y": 200,
+      "ownerId": 7,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 670,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 570,
+       "y": 200,
+       "ownerId": 7,
+       "terminalIndex": 1
+      },
+      {
+       "x": 670,
+       "y": 200
+      }
+     ],
+     "id": 9
+    },
+    {
+     "type": "cb_block",
+     "x": 350,
+     "y": 300,
+     "flipH": true,
+     "id": 10,
+     "tex": "\\mathbf{A}"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 430,
+      "y": 200
+     },
+     "end": {
+      "x": 390,
+      "y": 300,
+      "ownerId": 10,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 430,
+       "y": 200
+      },
+      {
+       "x": 430,
+       "y": 300
+      },
+      {
+       "x": 390,
+       "y": 300,
+       "ownerId": 10,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 11
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 310,
+      "y": 300,
+      "ownerId": 10,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 260,
+      "y": 210,
+      "ownerId": 3,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 310,
+       "y": 300,
+       "ownerId": 10,
+       "terminalIndex": 1
+      },
+      {
+       "x": 260,
+       "y": 300
+      },
+      {
+       "x": 260,
+       "y": 210,
+       "ownerId": 3,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 12
+    },
+    {
+     "type": "text",
+     "text": "u",
+     "x": 70,
+     "y": 184,
+     "id": 13
+    },
+    {
+     "type": "text",
+     "text": "\u1e8b",
+     "x": 290,
+     "y": 184,
+     "id": 14
+    },
+    {
+     "type": "text",
+     "text": "x",
+     "x": 432,
+     "y": 184,
+     "id": 15
+    },
+    {
+     "type": "text",
+     "text": "y",
+     "x": 640,
+     "y": 184,
+     "id": 16
+    }
+   ]
+  }
+ ]
+}

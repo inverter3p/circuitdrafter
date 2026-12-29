@@ -1,0 +1,936 @@
+{
+ "name": "Board schematics",
+ "examples": [
+  {
+   "category": "Board schematics",
+   "name": "555 LED flasher board (connectors, IC box, NC, test point)",
+   "elements": [
+    {
+     "type": "ic",
+     "x": 600,
+     "y": 400,
+     "id": 1,
+     "pinsText": "L 4 ~{RST}\nL 7 DIS\nL 6 THR\nL 2 TRIG\nR 3 OUT\nR 5 CV\nT 8 VCC\nB 1 GND",
+     "labelTextId": 2,
+     "showLabel": true,
+     "valueTextId": 3,
+     "showValue": true
+    },
+    {
+     "type": "text",
+     "text": "U_{1}",
+     "x": 554,
+     "y": 306,
+     "parentId": 1,
+     "associationRole": "label",
+     "id": 2
+    },
+    {
+     "type": "text",
+     "text": "NE555",
+     "x": 636,
+     "y": 510,
+     "isItalic": false,
+     "parentId": 1,
+     "associationRole": "value",
+     "id": 3
+    },
+    {
+     "type": "conn_tb",
+     "x": 140,
+     "y": 200,
+     "flipH": true,
+     "id": 4,
+     "pins": 2,
+     "names": "1=+9V, 2=0V",
+     "labelTextId": 5,
+     "showLabel": true
+    },
+    {
+     "type": "text",
+     "text": "J_{1}",
+     "x": 140,
+     "y": 172,
+     "parentId": 4,
+     "associationRole": "label",
+     "id": 5
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 180,
+      "y": 200,
+      "ownerId": 4,
+      "terminalIndex": 0
+     },
+     "end": {
+      "x": 600,
+      "y": 300,
+      "ownerId": 1,
+      "terminalIndex": 6
+     },
+     "points": [
+      {
+       "x": 180,
+       "y": 200,
+       "ownerId": 4,
+       "terminalIndex": 0
+      },
+      {
+       "x": 600,
+       "y": 200
+      },
+      {
+       "x": 600,
+       "y": 300,
+       "ownerId": 1,
+       "terminalIndex": 6
+      }
+     ],
+     "id": 6
+    },
+    {
+     "type": "rail",
+     "x": 340,
+     "y": 180,
+     "id": 7,
+     "net": "+9V",
+     "style": "bar"
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 520,
+      "y": 380,
+      "ownerId": 1,
+      "terminalIndex": 0
+     },
+     "end": {
+      "x": 480,
+      "y": 200
+     },
+     "points": [
+      {
+       "x": 520,
+       "y": 380,
+       "ownerId": 1,
+       "terminalIndex": 0
+      },
+      {
+       "x": 480,
+       "y": 380
+      },
+      {
+       "x": 480,
+       "y": 200
+      }
+     ],
+     "id": 8
+    },
+    {
+     "type": "resistor",
+     "x": 440,
+     "y": 280,
+     "rotation": 90,
+     "id": 9,
+     "labelTextId": 10,
+     "showLabel": true,
+     "valueTextId": 11,
+     "showValue": true
+    },
+    {
+     "type": "text",
+     "text": "R_{1}",
+     "x": 466,
+     "y": 271,
+     "parentId": 9,
+     "associationRole": "label",
+     "id": 10
+    },
+    {
+     "type": "text",
+     "text": "1 k\u03a9",
+     "x": 472,
+     "y": 290,
+     "isItalic": false,
+     "parentId": 9,
+     "associationRole": "value",
+     "id": 11
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 440,
+      "y": 200
+     },
+     "end": {
+      "x": 440,
+      "y": 240,
+      "ownerId": 9,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 440,
+       "y": 200
+      },
+      {
+       "x": 440,
+       "y": 240,
+       "ownerId": 9,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 12
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 440,
+      "y": 320,
+      "ownerId": 9,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 520,
+      "y": 400,
+      "ownerId": 1,
+      "terminalIndex": 1
+     },
+     "points": [
+      {
+       "x": 440,
+       "y": 320,
+       "ownerId": 9,
+       "terminalIndex": 1
+      },
+      {
+       "x": 440,
+       "y": 400
+      },
+      {
+       "x": 520,
+       "y": 400,
+       "ownerId": 1,
+       "terminalIndex": 1
+      }
+     ],
+     "id": 13
+    },
+    {
+     "type": "resistor",
+     "x": 440,
+     "y": 480,
+     "rotation": 90,
+     "id": 14,
+     "labelTextId": 15,
+     "showLabel": true,
+     "valueTextId": 16,
+     "showValue": true
+    },
+    {
+     "type": "text",
+     "text": "R_{2}",
+     "x": 466,
+     "y": 471,
+     "parentId": 14,
+     "associationRole": "label",
+     "id": 15
+    },
+    {
+     "type": "text",
+     "text": "10 k\u03a9",
+     "x": 476,
+     "y": 490,
+     "isItalic": false,
+     "parentId": 14,
+     "associationRole": "value",
+     "id": 16
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 440,
+      "y": 400
+     },
+     "end": {
+      "x": 440,
+      "y": 440,
+      "ownerId": 14,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 440,
+       "y": 400
+      },
+      {
+       "x": 440,
+       "y": 440,
+       "ownerId": 14,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 17
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 520,
+      "y": 420,
+      "ownerId": 1,
+      "terminalIndex": 2
+     },
+     "end": {
+      "x": 520,
+      "y": 440,
+      "ownerId": 1,
+      "terminalIndex": 3
+     },
+     "points": [
+      {
+       "x": 520,
+       "y": 420,
+       "ownerId": 1,
+       "terminalIndex": 2
+      },
+      {
+       "x": 500,
+       "y": 420
+      },
+      {
+       "x": 500,
+       "y": 440
+      },
+      {
+       "x": 520,
+       "y": 440,
+       "ownerId": 1,
+       "terminalIndex": 3
+      }
+     ],
+     "id": 18
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 500,
+      "y": 440
+     },
+     "end": {
+      "x": 440,
+      "y": 520,
+      "ownerId": 14,
+      "terminalIndex": 1
+     },
+     "points": [
+      {
+       "x": 500,
+       "y": 440
+      },
+      {
+       "x": 500,
+       "y": 560
+      },
+      {
+       "x": 440,
+       "y": 560
+      },
+      {
+       "x": 440,
+       "y": 520,
+       "ownerId": 14,
+       "terminalIndex": 1
+      }
+     ],
+     "id": 19
+    },
+    {
+     "type": "capacitor",
+     "x": 500,
+     "y": 640,
+     "rotation": 90,
+     "id": 20,
+     "labelTextId": 21,
+     "showLabel": true,
+     "valueTextId": 22,
+     "showValue": true
+    },
+    {
+     "type": "text",
+     "text": "C_{1}",
+     "x": 526,
+     "y": 631,
+     "parentId": 20,
+     "associationRole": "label",
+     "id": 21
+    },
+    {
+     "type": "text",
+     "text": "10 \u00b5F",
+     "x": 536,
+     "y": 650,
+     "isItalic": false,
+     "parentId": 20,
+     "associationRole": "value",
+     "id": 22
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 500,
+      "y": 560
+     },
+     "end": {
+      "x": 500,
+      "y": 600,
+      "ownerId": 20,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 500,
+       "y": 560
+      },
+      {
+       "x": 500,
+       "y": 600,
+       "ownerId": 20,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 23
+    },
+    {
+     "type": "nc",
+     "x": 680,
+     "y": 400,
+     "id": 24
+    },
+    {
+     "type": "resistor",
+     "x": 780,
+     "y": 380,
+     "id": 25,
+     "labelTextId": 26,
+     "showLabel": true,
+     "valueTextId": 27,
+     "showValue": true
+    },
+    {
+     "type": "text",
+     "text": "R_{3}",
+     "x": 780,
+     "y": 353,
+     "parentId": 25,
+     "associationRole": "label",
+     "id": 26
+    },
+    {
+     "type": "text",
+     "text": "470 \u03a9",
+     "x": 780,
+     "y": 407,
+     "isItalic": false,
+     "parentId": 25,
+     "associationRole": "value",
+     "id": 27
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 680,
+      "y": 380,
+      "ownerId": 1,
+      "terminalIndex": 4
+     },
+     "end": {
+      "x": 740,
+      "y": 380,
+      "ownerId": 25,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 680,
+       "y": 380,
+       "ownerId": 1,
+       "terminalIndex": 4
+      },
+      {
+       "x": 740,
+       "y": 380,
+       "ownerId": 25,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 28
+    },
+    {
+     "type": "tp",
+     "x": 710,
+     "y": 360,
+     "id": 29,
+     "labelTextId": 30,
+     "showLabel": true
+    },
+    {
+     "type": "text",
+     "text": "TP_{1}",
+     "x": 732,
+     "y": 355,
+     "parentId": 29,
+     "associationRole": "label",
+     "id": 30
+    },
+    {
+     "type": "led",
+     "x": 860,
+     "y": 470,
+     "rotation": 90,
+     "id": 31,
+     "labelTextId": 32,
+     "showLabel": true
+    },
+    {
+     "type": "text",
+     "text": "D_{1}",
+     "x": 899,
+     "y": 470,
+     "parentId": 31,
+     "associationRole": "label",
+     "id": 32
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 820,
+      "y": 380,
+      "ownerId": 25,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 860,
+      "y": 440,
+      "ownerId": 31,
+      "terminalIndex": 0
+     },
+     "points": [
+      {
+       "x": 820,
+       "y": 380,
+       "ownerId": 25,
+       "terminalIndex": 1
+      },
+      {
+       "x": 860,
+       "y": 380
+      },
+      {
+       "x": 860,
+       "y": 440,
+       "ownerId": 31,
+       "terminalIndex": 0
+      }
+     ],
+     "id": 33
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 180,
+      "y": 220,
+      "ownerId": 4,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 860,
+      "y": 500,
+      "ownerId": 31,
+      "terminalIndex": 1
+     },
+     "points": [
+      {
+       "x": 180,
+       "y": 220,
+       "ownerId": 4,
+       "terminalIndex": 1
+      },
+      {
+       "x": 220,
+       "y": 220
+      },
+      {
+       "x": 220,
+       "y": 720
+      },
+      {
+       "x": 860,
+       "y": 720
+      },
+      {
+       "x": 860,
+       "y": 500,
+       "ownerId": 31,
+       "terminalIndex": 1
+      }
+     ],
+     "id": 34
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 600,
+      "y": 500,
+      "ownerId": 1,
+      "terminalIndex": 7
+     },
+     "end": {
+      "x": 600,
+      "y": 720
+     },
+     "points": [
+      {
+       "x": 600,
+       "y": 500,
+       "ownerId": 1,
+       "terminalIndex": 7
+      },
+      {
+       "x": 600,
+       "y": 720
+      }
+     ],
+     "id": 35
+    },
+    {
+     "type": "wire",
+     "routing": "auto",
+     "start": {
+      "x": 500,
+      "y": 680,
+      "ownerId": 20,
+      "terminalIndex": 1
+     },
+     "end": {
+      "x": 500,
+      "y": 720
+     },
+     "points": [
+      {
+       "x": 500,
+       "y": 680,
+       "ownerId": 20,
+       "terminalIndex": 1
+      },
+      {
+       "x": 500,
+       "y": 720
+      }
+     ],
+     "id": 36
+    },
+    {
+     "type": "gnd",
+     "x": 300,
+     "y": 730,
+     "id": 37
+    }
+   ]
+  },
+  {
+   "category": "Board schematics",
+   "name": "Connector, IC and net symbols (sheet)",
+   "elements": [
+    {
+     "type": "conn_hdr",
+     "x": 120,
+     "y": 160,
+     "id": 1,
+     "pins": 4,
+     "names": "1=+5V, 2=SDA, 3=SCL, 4=GND",
+     "labelTextId": 2,
+     "showLabel": true
+    },
+    {
+     "type": "text",
+     "text": "J_{1}",
+     "x": 120,
+     "y": 112,
+     "parentId": 1,
+     "associationRole": "label",
+     "id": 2
+    },
+    {
+     "type": "text",
+     "text": "Header 1\u00d74, pin names",
+     "x": 130,
+     "y": 260,
+     "isItalic": false,
+     "id": 3
+    },
+    {
+     "type": "conn_hdr",
+     "x": 320,
+     "y": 160,
+     "id": 4,
+     "pins": 10,
+     "rows": "2",
+     "labelTextId": 5,
+     "showLabel": true
+    },
+    {
+     "type": "text",
+     "text": "J_{2}",
+     "x": 320,
+     "y": 92,
+     "parentId": 4,
+     "associationRole": "label",
+     "id": 5
+    },
+    {
+     "type": "text",
+     "text": "Header 2\u00d75 (odd/even)",
+     "x": 320,
+     "y": 280,
+     "isItalic": false,
+     "id": 6
+    },
+    {
+     "type": "conn_tb",
+     "x": 500,
+     "y": 160,
+     "id": 7,
+     "pins": 3,
+     "names": "1=L, 2=N, 3=PE",
+     "labelTextId": 8,
+     "showLabel": true
+    },
+    {
+     "type": "text",
+     "text": "J_{3}",
+     "x": 500,
+     "y": 112,
+     "parentId": 7,
+     "associationRole": "label",
+     "id": 8
+    },
+    {
+     "type": "text",
+     "text": "Terminal block, 3 ways",
+     "x": 510,
+     "y": 260,
+     "isItalic": false,
+     "id": 9
+    },
+    {
+     "type": "conn_jp",
+     "x": 660,
+     "y": 160,
+     "id": 10,
+     "pins": 2,
+     "bar": "12",
+     "labelTextId": 11,
+     "showLabel": true
+    },
+    {
+     "type": "text",
+     "text": "JP_{1}",
+     "x": 660,
+     "y": 132,
+     "parentId": 10,
+     "associationRole": "label",
+     "id": 11
+    },
+    {
+     "type": "conn_jp",
+     "x": 760,
+     "y": 160,
+     "id": 12,
+     "pins": 3,
+     "bar": "23",
+     "labelTextId": 13,
+     "showLabel": true
+    },
+    {
+     "type": "text",
+     "text": "JP_{2}",
+     "x": 760,
+     "y": 112,
+     "parentId": 12,
+     "associationRole": "label",
+     "id": 13
+    },
+    {
+     "type": "text",
+     "text": "Jumpers: 1-2 closed, 2-3 closed",
+     "x": 720,
+     "y": 260,
+     "isItalic": false,
+     "id": 14
+    },
+    {
+     "type": "ic",
+     "x": 220,
+     "y": 460,
+     "id": 15,
+     "pinsText": "L 2 IN\nL 3 ~{SD}\nR 8 VB\nR 7 HO\nR 6 VS\nR 5 LO\nT 1 VCC\nB 4 COM",
+     "labelTextId": 16,
+     "showLabel": true,
+     "valueTextId": 17,
+     "showValue": true
+    },
+    {
+     "type": "text",
+     "text": "U_{1}",
+     "x": 174,
+     "y": 366,
+     "parentId": 15,
+     "associationRole": "label",
+     "id": 16
+    },
+    {
+     "type": "text",
+     "text": "IR2104",
+     "x": 256,
+     "y": 570,
+     "isItalic": false,
+     "parentId": 15,
+     "associationRole": "value",
+     "id": 17
+    },
+    {
+     "type": "text",
+     "text": "IC box from a pin list (preset IR2104)",
+     "x": 220,
+     "y": 620,
+     "isItalic": false,
+     "id": 18
+    },
+    {
+     "type": "rail",
+     "x": 480,
+     "y": 380,
+     "id": 19,
+     "net": "+12V",
+     "style": "bar"
+    },
+    {
+     "type": "rail",
+     "x": 560,
+     "y": 380,
+     "id": 20,
+     "net": "VCC",
+     "style": "arrow"
+    },
+    {
+     "type": "rail",
+     "x": 640,
+     "y": 380,
+     "id": 21,
+     "net": "+3V3",
+     "style": "circle"
+    },
+    {
+     "type": "text",
+     "text": "Power rails (named nets)",
+     "x": 560,
+     "y": 430,
+     "isItalic": false,
+     "id": 22
+    },
+    {
+     "type": "gnd_x",
+     "x": 460,
+     "y": 500,
+     "id": 23,
+     "style": "bars",
+     "net": "GND"
+    },
+    {
+     "type": "gnd_x",
+     "x": 540,
+     "y": 500,
+     "id": 24,
+     "style": "signal",
+     "net": "AGND"
+    },
+    {
+     "type": "gnd_x",
+     "x": 620,
+     "y": 500,
+     "id": 25,
+     "style": "chassis",
+     "net": "CHASSIS"
+    },
+    {
+     "type": "gnd_x",
+     "x": 700,
+     "y": 500,
+     "id": 26,
+     "style": "earth",
+     "net": "PE"
+    },
+    {
+     "type": "text",
+     "text": "Grounds: GND, AGND, chassis, protective earth",
+     "x": 580,
+     "y": 570,
+     "isItalic": false,
+     "id": 27
+    },
+    {
+     "type": "nc",
+     "x": 480,
+     "y": 640,
+     "id": 28
+    },
+    {
+     "type": "text",
+     "text": "No-connect",
+     "x": 540,
+     "y": 640,
+     "isItalic": false,
+     "id": 29
+    },
+    {
+     "type": "tp",
+     "x": 680,
+     "y": 640,
+     "id": 30,
+     "labelTextId": 31,
+     "showLabel": true
+    },
+    {
+     "type": "text",
+     "text": "TP_{1}",
+     "x": 702,
+     "y": 635,
+     "parentId": 30,
+     "associationRole": "label",
+     "id": 31
+    },
+    {
+     "type": "text",
+     "text": "Test point",
+     "x": 760,
+     "y": 640,
+     "isItalic": false,
+     "id": 32
+    }
+   ]
+  }
+ ]
+}

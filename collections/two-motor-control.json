@@ -1,0 +1,2387 @@
+{
+  "version": "1.06",
+  "elements": [
+    {
+      "type": "text",
+      "text": "1PH",
+      "x": 230,
+      "y": 30,
+      "isItalic": false,
+      "id": 1
+    },
+    {
+      "type": "text",
+      "text": "PE",
+      "x": 100,
+      "y": 46,
+      "isItalic": false,
+      "id": 2
+    },
+    {
+      "type": "text",
+      "text": "L",
+      "x": 186,
+      "y": 46,
+      "isItalic": false,
+      "id": 3
+    },
+    {
+      "type": "text",
+      "text": "N",
+      "x": 274,
+      "y": 46,
+      "isItalic": false,
+      "id": 4
+    },
+    {
+      "type": "text",
+      "text": "1.5 mm²",
+      "x": 330,
+      "y": 86,
+      "isItalic": false,
+      "id": 5
+    },
+    {
+      "type": "sld_cb",
+      "x": 200,
+      "y": 160,
+      "id": 6,
+      "labelTextId": 11,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "sld_cb",
+      "x": 260,
+      "y": 160,
+      "id": 7,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 200,
+        "y": 60
+      },
+      "end": {
+        "x": 200,
+        "y": 120,
+        "ownerId": 6,
+        "ownerType": "sld_cb",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 200,
+          "y": 60
+        },
+        {
+          "x": 200,
+          "y": 120,
+          "ownerId": 6,
+          "ownerType": "sld_cb",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 8
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 260,
+        "y": 60
+      },
+      "end": {
+        "x": 260,
+        "y": 120,
+        "ownerId": 7,
+        "ownerType": "sld_cb",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 260,
+          "y": 60
+        },
+        {
+          "x": 260,
+          "y": 120,
+          "ownerId": 7,
+          "ownerType": "sld_cb",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 9
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 193,
+        "y": 162
+      },
+      "end": {
+        "x": 253,
+        "y": 162
+      },
+      "points": [
+        {
+          "x": 193,
+          "y": 162
+        },
+        {
+          "x": 253,
+          "y": 162
+        }
+      ],
+      "id": 10,
+      "dashed": true
+    },
+    {
+      "type": "text",
+      "text": "QF1",
+      "x": 140,
+      "y": 200,
+      "isItalic": false,
+      "parentId": 6,
+      "associationRole": "label",
+      "id": 11
+    },
+    {
+      "type": "text",
+      "text": "L1",
+      "x": 186,
+      "y": 226,
+      "isItalic": false,
+      "id": 12
+    },
+    {
+      "type": "text",
+      "text": "N1",
+      "x": 274,
+      "y": 226,
+      "isItalic": false,
+      "id": 13
+    },
+    {
+      "type": "sld_contactor",
+      "x": 200,
+      "y": 360,
+      "id": 14,
+      "labelTextId": 20,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "sld_contactor",
+      "x": 260,
+      "y": 360,
+      "id": 15,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "sld_contactor",
+      "x": 320,
+      "y": 360,
+      "id": 16,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "sld_contactor",
+      "x": 380,
+      "y": 360,
+      "id": 17,
+      "labelTextId": 21,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 193,
+        "y": 362
+      },
+      "end": {
+        "x": 253,
+        "y": 362
+      },
+      "points": [
+        {
+          "x": 193,
+          "y": 362
+        },
+        {
+          "x": 253,
+          "y": 362
+        }
+      ],
+      "id": 18,
+      "dashed": true
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 313,
+        "y": 362
+      },
+      "end": {
+        "x": 373,
+        "y": 362
+      },
+      "points": [
+        {
+          "x": 313,
+          "y": 362
+        },
+        {
+          "x": 373,
+          "y": 362
+        }
+      ],
+      "id": 19,
+      "dashed": true
+    },
+    {
+      "type": "text",
+      "text": "KM1",
+      "x": 140,
+      "y": 400,
+      "isItalic": false,
+      "parentId": 14,
+      "associationRole": "label",
+      "id": 20
+    },
+    {
+      "type": "text",
+      "text": "KM2",
+      "x": 430,
+      "y": 400,
+      "isItalic": false,
+      "parentId": 17,
+      "associationRole": "label",
+      "id": 21
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 200,
+        "y": 200,
+        "ownerId": 6,
+        "ownerType": "sld_cb",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 200,
+        "y": 320,
+        "ownerId": 14,
+        "ownerType": "sld_contactor",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 200,
+          "y": 200,
+          "ownerId": 6,
+          "ownerType": "sld_cb",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 200,
+          "y": 320,
+          "ownerId": 14,
+          "ownerType": "sld_contactor",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 22
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 260,
+        "y": 200,
+        "ownerId": 7,
+        "ownerType": "sld_cb",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 260,
+        "y": 320,
+        "ownerId": 15,
+        "ownerType": "sld_contactor",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 260,
+          "y": 200,
+          "ownerId": 7,
+          "ownerType": "sld_cb",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 260,
+          "y": 320,
+          "ownerId": 15,
+          "ownerType": "sld_contactor",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 23
+    },
+    {
+      "type": "ctl_thermal",
+      "x": 200,
+      "y": 480,
+      "id": 24,
+      "labelTextId": 29,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "ctl_thermal",
+      "x": 260,
+      "y": 480,
+      "id": 25,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 200,
+        "y": 400,
+        "ownerId": 14,
+        "ownerType": "sld_contactor",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 200,
+        "y": 440,
+        "ownerId": 24,
+        "ownerType": "ctl_thermal",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 200,
+          "y": 400,
+          "ownerId": 14,
+          "ownerType": "sld_contactor",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 200,
+          "y": 440,
+          "ownerId": 24,
+          "ownerType": "ctl_thermal",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 26
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 260,
+        "y": 400,
+        "ownerId": 15,
+        "ownerType": "sld_contactor",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 260,
+        "y": 440,
+        "ownerId": 25,
+        "ownerType": "ctl_thermal",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 260,
+          "y": 400,
+          "ownerId": 15,
+          "ownerType": "sld_contactor",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 260,
+          "y": 440,
+          "ownerId": 25,
+          "ownerType": "ctl_thermal",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 27
+    },
+    {
+      "type": "path-wire",
+      "points": [
+        {
+          "x": 180,
+          "y": 456
+        },
+        {
+          "x": 280,
+          "y": 456
+        },
+        {
+          "x": 280,
+          "y": 504
+        },
+        {
+          "x": 180,
+          "y": 504
+        },
+        {
+          "x": 180,
+          "y": 456
+        }
+      ],
+      "corners": {},
+      "shapes": {},
+      "arrows": [],
+      "commandStr": "h 100 v 48 h -100 v -48",
+      "id": 28,
+      "dashed": true
+    },
+    {
+      "type": "text",
+      "text": "FR1",
+      "x": 140,
+      "y": 520,
+      "isItalic": false,
+      "parentId": 24,
+      "associationRole": "label",
+      "id": 29
+    },
+    {
+      "type": "motor",
+      "x": 230,
+      "y": 640,
+      "rotation": 270,
+      "id": 30,
+      "labelTextId": 36,
+      "showLabel": true,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "motor",
+      "x": 350,
+      "y": 640,
+      "rotation": 270,
+      "id": 31,
+      "labelTextId": 37,
+      "showLabel": true,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 200,
+        "y": 520,
+        "ownerId": 24,
+        "ownerType": "ctl_thermal",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 200,
+        "y": 640,
+        "ownerId": 30,
+        "ownerType": "motor",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 200,
+          "y": 520,
+          "ownerId": 24,
+          "ownerType": "ctl_thermal",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 200,
+          "y": 640,
+          "ownerId": 30,
+          "ownerType": "motor",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 32
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 260,
+        "y": 520,
+        "ownerId": 25,
+        "ownerType": "ctl_thermal",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 260,
+        "y": 640,
+        "ownerId": 30,
+        "ownerType": "motor",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 260,
+          "y": 520,
+          "ownerId": 25,
+          "ownerType": "ctl_thermal",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 260,
+          "y": 640,
+          "ownerId": 30,
+          "ownerType": "motor",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 33
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 320,
+        "y": 400,
+        "ownerId": 16,
+        "ownerType": "sld_contactor",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 320,
+        "y": 640,
+        "ownerId": 31,
+        "ownerType": "motor",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 320,
+          "y": 400,
+          "ownerId": 16,
+          "ownerType": "sld_contactor",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 320,
+          "y": 640,
+          "ownerId": 31,
+          "ownerType": "motor",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 34
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 380,
+        "y": 400,
+        "ownerId": 17,
+        "ownerType": "sld_contactor",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 380,
+        "y": 640,
+        "ownerId": 31,
+        "ownerType": "motor",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 380,
+          "y": 400,
+          "ownerId": 17,
+          "ownerType": "sld_contactor",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 380,
+          "y": 640,
+          "ownerId": 31,
+          "ownerType": "motor",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 35
+    },
+    {
+      "type": "text",
+      "text": "M1",
+      "x": 230,
+      "y": 674,
+      "isItalic": false,
+      "parentId": 30,
+      "associationRole": "label",
+      "id": 36
+    },
+    {
+      "type": "text",
+      "text": "M2",
+      "x": 350,
+      "y": 674,
+      "isItalic": false,
+      "parentId": 31,
+      "associationRole": "label",
+      "id": 37
+    },
+    {
+      "type": "text",
+      "text": "U1",
+      "x": 186,
+      "y": 580,
+      "isItalic": false,
+      "id": 38
+    },
+    {
+      "type": "text",
+      "text": "W1",
+      "x": 274,
+      "y": 580,
+      "isItalic": false,
+      "id": 39
+    },
+    {
+      "type": "text",
+      "text": "U2",
+      "x": 306,
+      "y": 580,
+      "isItalic": false,
+      "id": 40
+    },
+    {
+      "type": "text",
+      "text": "W2",
+      "x": 394,
+      "y": 580,
+      "isItalic": false,
+      "id": 41
+    },
+    {
+      "type": "sld_cb",
+      "x": 540,
+      "y": 200,
+      "rotation": 270,
+      "flipV": true,
+      "id": 42,
+      "labelTextId": 49,
+      "showLabel": true,
+      "flipH": false
+    },
+    {
+      "type": "sld_cb",
+      "x": 540,
+      "y": 260,
+      "rotation": 270,
+      "flipV": true,
+      "id": 43,
+      "flipH": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 542,
+        "y": 193
+      },
+      "end": {
+        "x": 542,
+        "y": 253
+      },
+      "points": [
+        {
+          "x": 542,
+          "y": 193
+        },
+        {
+          "x": 542,
+          "y": 253
+        }
+      ],
+      "id": 44,
+      "dashed": true
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 200,
+        "y": 260
+      },
+      "end": {
+        "x": 500,
+        "y": 200,
+        "ownerId": 42,
+        "ownerType": "sld_cb",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 200,
+          "y": 260
+        },
+        {
+          "x": 460,
+          "y": 260
+        },
+        {
+          "x": 460,
+          "y": 200
+        },
+        {
+          "x": 500,
+          "y": 200,
+          "ownerId": 42,
+          "ownerType": "sld_cb",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 45
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 260,
+        "y": 280
+      },
+      "end": {
+        "x": 500,
+        "y": 260,
+        "ownerId": 43,
+        "ownerType": "sld_cb",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 260,
+          "y": 280
+        },
+        {
+          "x": 480,
+          "y": 280
+        },
+        {
+          "x": 480,
+          "y": 260
+        },
+        {
+          "x": 500,
+          "y": 260,
+          "ownerId": 43,
+          "ownerType": "sld_cb",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 46
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 320,
+        "y": 260
+      },
+      "end": {
+        "x": 320,
+        "y": 320,
+        "ownerId": 16,
+        "ownerType": "sld_contactor",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 320,
+          "y": 260
+        },
+        {
+          "x": 320,
+          "y": 320,
+          "ownerId": 16,
+          "ownerType": "sld_contactor",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 47
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 380,
+        "y": 280
+      },
+      "end": {
+        "x": 380,
+        "y": 320,
+        "ownerId": 17,
+        "ownerType": "sld_contactor",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 380,
+          "y": 280
+        },
+        {
+          "x": 380,
+          "y": 320,
+          "ownerId": 17,
+          "ownerType": "sld_contactor",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 48
+    },
+    {
+      "type": "text",
+      "text": "QF2",
+      "x": 540,
+      "y": 160,
+      "isItalic": false,
+      "parentId": 42,
+      "associationRole": "label",
+      "id": 49
+    },
+    {
+      "type": "transformer",
+      "x": 640,
+      "y": 230,
+      "id": 50,
+      "labelTextId": 53,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 580,
+        "y": 200,
+        "ownerId": 42,
+        "ownerType": "sld_cb",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 600,
+        "y": 200,
+        "ownerId": 50,
+        "ownerType": "transformer",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 580,
+          "y": 200,
+          "ownerId": 42,
+          "ownerType": "sld_cb",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 600,
+          "y": 200,
+          "ownerId": 50,
+          "ownerType": "transformer",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 51
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 580,
+        "y": 260,
+        "ownerId": 43,
+        "ownerType": "sld_cb",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 600,
+        "y": 260,
+        "ownerId": 50,
+        "ownerType": "transformer",
+        "terminalIndex": 1,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 580,
+          "y": 260,
+          "ownerId": 43,
+          "ownerType": "sld_cb",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 600,
+          "y": 260,
+          "ownerId": 50,
+          "ownerType": "transformer",
+          "terminalIndex": 1,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 52
+    },
+    {
+      "type": "text",
+      "text": "TC",
+      "x": 640,
+      "y": 182,
+      "isItalic": false,
+      "parentId": 50,
+      "associationRole": "label",
+      "id": 53
+    },
+    {
+      "type": "text",
+      "text": "AC 24 V, 60 VA",
+      "x": 600,
+      "y": 300,
+      "isItalic": false,
+      "id": 54
+    },
+    {
+      "type": "sld_cb",
+      "x": 760,
+      "y": 200,
+      "rotation": 270,
+      "flipV": true,
+      "id": 55,
+      "labelTextId": 57,
+      "showLabel": true,
+      "flipH": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 680,
+        "y": 200,
+        "ownerId": 50,
+        "ownerType": "transformer",
+        "terminalIndex": 2,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 720,
+        "y": 200,
+        "ownerId": 55,
+        "ownerType": "sld_cb",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 680,
+          "y": 200,
+          "ownerId": 50,
+          "ownerType": "transformer",
+          "terminalIndex": 2,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 720,
+          "y": 200,
+          "ownerId": 55,
+          "ownerType": "sld_cb",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 56
+    },
+    {
+      "type": "text",
+      "text": "QF3",
+      "x": 760,
+      "y": 226,
+      "isItalic": false,
+      "parentId": 55,
+      "associationRole": "label",
+      "id": 57
+    },
+    {
+      "type": "ctl_ol_nc",
+      "x": 880,
+      "y": 200,
+      "rotation": 270,
+      "flipV": true,
+      "id": 58,
+      "labelTextId": 60,
+      "showLabel": true,
+      "flipH": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 800,
+        "y": 200,
+        "ownerId": 55,
+        "ownerType": "sld_cb",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 840,
+        "y": 200,
+        "ownerId": 58,
+        "ownerType": "ctl_ol_nc",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 800,
+          "y": 200,
+          "ownerId": 55,
+          "ownerType": "sld_cb",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 840,
+          "y": 200,
+          "ownerId": 58,
+          "ownerType": "ctl_ol_nc",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 59
+    },
+    {
+      "type": "text",
+      "text": "FR1",
+      "x": 880,
+      "y": 234,
+      "isItalic": false,
+      "parentId": 58,
+      "associationRole": "label",
+      "id": 60
+    },
+    {
+      "type": "ctl_ls_nc",
+      "x": 1000,
+      "y": 200,
+      "rotation": 270,
+      "flipV": true,
+      "id": 61,
+      "labelTextId": 63,
+      "showLabel": true,
+      "flipH": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 920,
+        "y": 200,
+        "ownerId": 58,
+        "ownerType": "ctl_ol_nc",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 960,
+        "y": 200,
+        "ownerId": 61,
+        "ownerType": "ctl_ls_nc",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 920,
+          "y": 200,
+          "ownerId": 58,
+          "ownerType": "ctl_ol_nc",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 960,
+          "y": 200,
+          "ownerId": 61,
+          "ownerType": "ctl_ls_nc",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 62
+    },
+    {
+      "type": "text",
+      "text": "SQ1",
+      "x": 1000,
+      "y": 234,
+      "isItalic": false,
+      "parentId": 61,
+      "associationRole": "label",
+      "id": 63
+    },
+    {
+      "type": "ctl_ls_nc",
+      "x": 1120,
+      "y": 200,
+      "rotation": 270,
+      "flipV": true,
+      "id": 64,
+      "labelTextId": 66,
+      "showLabel": true,
+      "flipH": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1040,
+        "y": 200,
+        "ownerId": 61,
+        "ownerType": "ctl_ls_nc",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 1080,
+        "y": 200,
+        "ownerId": 64,
+        "ownerType": "ctl_ls_nc",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 1040,
+          "y": 200,
+          "ownerId": 61,
+          "ownerType": "ctl_ls_nc",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 1080,
+          "y": 200,
+          "ownerId": 64,
+          "ownerType": "ctl_ls_nc",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 65
+    },
+    {
+      "type": "text",
+      "text": "SQ2",
+      "x": 1120,
+      "y": 234,
+      "isItalic": false,
+      "parentId": 64,
+      "associationRole": "label",
+      "id": 66
+    },
+    {
+      "type": "ctl_pb_nc",
+      "x": 1240,
+      "y": 200,
+      "rotation": 270,
+      "flipV": true,
+      "id": 67,
+      "labelTextId": 69,
+      "showLabel": true,
+      "flipH": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1160,
+        "y": 200,
+        "ownerId": 64,
+        "ownerType": "ctl_ls_nc",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 1200,
+        "y": 200,
+        "ownerId": 67,
+        "ownerType": "ctl_pb_nc",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 1160,
+          "y": 200,
+          "ownerId": 64,
+          "ownerType": "ctl_ls_nc",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 1200,
+          "y": 200,
+          "ownerId": 67,
+          "ownerType": "ctl_pb_nc",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 68
+    },
+    {
+      "type": "text",
+      "text": "TA",
+      "x": 1240,
+      "y": 234,
+      "isItalic": false,
+      "parentId": 67,
+      "associationRole": "label",
+      "id": 69
+    },
+    {
+      "type": "ctl_pb_nc",
+      "x": 1360,
+      "y": 200,
+      "rotation": 270,
+      "flipV": true,
+      "id": 70,
+      "labelTextId": 72,
+      "showLabel": true,
+      "flipH": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1280,
+        "y": 200,
+        "ownerId": 67,
+        "ownerType": "ctl_pb_nc",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 1320,
+        "y": 200,
+        "ownerId": 70,
+        "ownerType": "ctl_pb_nc",
+        "terminalIndex": 0,
+        "dir": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "points": [
+        {
+          "x": 1280,
+          "y": 200,
+          "ownerId": 67,
+          "ownerType": "ctl_pb_nc",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 1320,
+          "y": 200,
+          "ownerId": 70,
+          "ownerType": "ctl_pb_nc",
+          "terminalIndex": 0,
+          "dir": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "id": 71
+    },
+    {
+      "type": "text",
+      "text": "SB2",
+      "x": 1360,
+      "y": 234,
+      "isItalic": false,
+      "parentId": 70,
+      "associationRole": "label",
+      "id": 72
+    },
+    {
+      "type": "text",
+      "text": "1",
+      "x": 700,
+      "y": 184,
+      "isItalic": false,
+      "id": 73
+    },
+    {
+      "type": "text",
+      "text": "2",
+      "x": 820,
+      "y": 184,
+      "isItalic": false,
+      "id": 74
+    },
+    {
+      "type": "text",
+      "text": "3",
+      "x": 940,
+      "y": 184,
+      "isItalic": false,
+      "id": 75
+    },
+    {
+      "type": "text",
+      "text": "4",
+      "x": 1060,
+      "y": 184,
+      "isItalic": false,
+      "id": 76
+    },
+    {
+      "type": "text",
+      "text": "5",
+      "x": 1180,
+      "y": 184,
+      "isItalic": false,
+      "id": 77
+    },
+    {
+      "type": "text",
+      "text": "6",
+      "x": 1300,
+      "y": 184,
+      "isItalic": false,
+      "id": 78
+    },
+    {
+      "type": "text",
+      "text": "7",
+      "x": 1420,
+      "y": 184,
+      "isItalic": false,
+      "id": 79
+    },
+    {
+      "type": "ctl_lamp",
+      "x": 820,
+      "y": 300,
+      "id": 80,
+      "labelTextId": 82,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 820,
+        "y": 200
+      },
+      "end": {
+        "x": 820,
+        "y": 260,
+        "ownerId": 80,
+        "ownerType": "ctl_lamp",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 820,
+          "y": 200
+        },
+        {
+          "x": 820,
+          "y": 260,
+          "ownerId": 80,
+          "ownerType": "ctl_lamp",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 81
+    },
+    {
+      "type": "text",
+      "text": "EL",
+      "x": 850,
+      "y": 300,
+      "isItalic": false,
+      "parentId": 80,
+      "associationRole": "label",
+      "id": 82
+    },
+    {
+      "type": "ctl_pb_no",
+      "x": 1440,
+      "y": 300,
+      "id": 83,
+      "labelTextId": 87,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "ctl_no",
+      "x": 1520,
+      "y": 300,
+      "id": 84,
+      "labelTextId": 88,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1400,
+        "y": 200,
+        "ownerId": 70,
+        "ownerType": "ctl_pb_nc",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 1440,
+        "y": 260,
+        "ownerId": 83,
+        "ownerType": "ctl_pb_no",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 1400,
+          "y": 200,
+          "ownerId": 70,
+          "ownerType": "ctl_pb_nc",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 1440,
+          "y": 200
+        },
+        {
+          "x": 1440,
+          "y": 260,
+          "ownerId": 83,
+          "ownerType": "ctl_pb_no",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 85
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1440,
+        "y": 220
+      },
+      "end": {
+        "x": 1520,
+        "y": 260,
+        "ownerId": 84,
+        "ownerType": "ctl_no",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 1440,
+          "y": 220
+        },
+        {
+          "x": 1520,
+          "y": 220
+        },
+        {
+          "x": 1520,
+          "y": 260,
+          "ownerId": 84,
+          "ownerType": "ctl_no",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 86
+    },
+    {
+      "type": "text",
+      "text": "SB1",
+      "x": 1378,
+      "y": 300,
+      "isItalic": false,
+      "parentId": 83,
+      "associationRole": "label",
+      "id": 87
+    },
+    {
+      "type": "text",
+      "text": "KM1",
+      "x": 1554,
+      "y": 300,
+      "isItalic": false,
+      "parentId": 84,
+      "associationRole": "label",
+      "id": 88
+    },
+    {
+      "type": "ctl_coil",
+      "x": 1440,
+      "y": 460,
+      "id": 89,
+      "labelTextId": 99,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1440,
+        "y": 340,
+        "ownerId": 83,
+        "ownerType": "ctl_pb_no",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 1440,
+        "y": 420,
+        "ownerId": 89,
+        "ownerType": "ctl_coil",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 1440,
+          "y": 340,
+          "ownerId": 83,
+          "ownerType": "ctl_pb_no",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 1440,
+          "y": 420,
+          "ownerId": 89,
+          "ownerType": "ctl_coil",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 90
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1520,
+        "y": 340,
+        "ownerId": 84,
+        "ownerType": "ctl_no",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 1440,
+        "y": 380
+      },
+      "points": [
+        {
+          "x": 1520,
+          "y": 340,
+          "ownerId": 84,
+          "ownerType": "ctl_no",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 1520,
+          "y": 380
+        },
+        {
+          "x": 1440,
+          "y": 380
+        }
+      ],
+      "id": 91
+    },
+    {
+      "type": "text",
+      "text": "8",
+      "x": 1500,
+      "y": 366,
+      "isItalic": false,
+      "id": 92
+    },
+    {
+      "type": "ctl_pb_no",
+      "x": 1600,
+      "y": 460,
+      "id": 93,
+      "labelTextId": 95,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1520,
+        "y": 380
+      },
+      "end": {
+        "x": 1600,
+        "y": 420,
+        "ownerId": 93,
+        "ownerType": "ctl_pb_no",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 1520,
+          "y": 380
+        },
+        {
+          "x": 1600,
+          "y": 380
+        },
+        {
+          "x": 1600,
+          "y": 420,
+          "ownerId": 93,
+          "ownerType": "ctl_pb_no",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 94
+    },
+    {
+      "type": "text",
+      "text": "SB3",
+      "x": 1634,
+      "y": 460,
+      "isItalic": false,
+      "parentId": 93,
+      "associationRole": "label",
+      "id": 95
+    },
+    {
+      "type": "ctl_coil",
+      "x": 1600,
+      "y": 560,
+      "id": 96,
+      "labelTextId": 100,
+      "showLabel": true,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1600,
+        "y": 500,
+        "ownerId": 93,
+        "ownerType": "ctl_pb_no",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 1600,
+        "y": 520,
+        "ownerId": 96,
+        "ownerType": "ctl_coil",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 1600,
+          "y": 500,
+          "ownerId": 93,
+          "ownerType": "ctl_pb_no",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 1600,
+          "y": 520,
+          "ownerId": 96,
+          "ownerType": "ctl_coil",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 97
+    },
+    {
+      "type": "text",
+      "text": "9",
+      "x": 1614,
+      "y": 506,
+      "isItalic": false,
+      "id": 98
+    },
+    {
+      "type": "text",
+      "text": "KM1",
+      "x": 1474,
+      "y": 460,
+      "isItalic": false,
+      "parentId": 89,
+      "associationRole": "label",
+      "id": 99
+    },
+    {
+      "type": "text",
+      "text": "KM2",
+      "x": 1636,
+      "y": 560,
+      "isItalic": false,
+      "parentId": 96,
+      "associationRole": "label",
+      "id": 100
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 680,
+        "y": 260,
+        "ownerId": 50,
+        "ownerType": "transformer",
+        "terminalIndex": 3,
+        "dir": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "end": {
+        "x": 1600,
+        "y": 600,
+        "ownerId": 96,
+        "ownerType": "ctl_coil",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "points": [
+        {
+          "x": 680,
+          "y": 260,
+          "ownerId": 50,
+          "ownerType": "transformer",
+          "terminalIndex": 3,
+          "dir": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "x": 680,
+          "y": 640
+        },
+        {
+          "x": 1600,
+          "y": 640
+        },
+        {
+          "x": 1600,
+          "y": 600,
+          "ownerId": 96,
+          "ownerType": "ctl_coil",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ],
+      "id": 101
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 1440,
+        "y": 500,
+        "ownerId": 89,
+        "ownerType": "ctl_coil",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 1440,
+        "y": 640
+      },
+      "points": [
+        {
+          "x": 1440,
+          "y": 500,
+          "ownerId": 89,
+          "ownerType": "ctl_coil",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 1440,
+          "y": 640
+        }
+      ],
+      "id": 102
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 820,
+        "y": 340,
+        "ownerId": 80,
+        "ownerType": "ctl_lamp",
+        "terminalIndex": 1,
+        "dir": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "end": {
+        "x": 820,
+        "y": 640
+      },
+      "points": [
+        {
+          "x": 820,
+          "y": 340,
+          "ownerId": 80,
+          "ownerType": "ctl_lamp",
+          "terminalIndex": 1,
+          "dir": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "x": 820,
+          "y": 640
+        }
+      ],
+      "id": 103
+    },
+    {
+      "type": "text",
+      "text": "0",
+      "x": 1100,
+      "y": 626,
+      "isItalic": false,
+      "id": 104
+    },
+    {
+      "type": "text",
+      "text": "0.75 mm²",
+      "x": 760,
+      "y": 660,
+      "isItalic": false,
+      "id": 105
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 100,
+        "y": 60
+      },
+      "end": {
+        "x": 680,
+        "y": 720
+      },
+      "points": [
+        {
+          "x": 100,
+          "y": 60
+        },
+        {
+          "x": 100,
+          "y": 720
+        },
+        {
+          "x": 680,
+          "y": 720
+        }
+      ],
+      "id": 106
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 680,
+        "y": 640
+      },
+      "end": {
+        "x": 680,
+        "y": 720
+      },
+      "points": [
+        {
+          "x": 680,
+          "y": 640
+        },
+        {
+          "x": 680,
+          "y": 720
+        }
+      ],
+      "id": 107
+    },
+    {
+      "type": "gnd",
+      "x": 680,
+      "y": 750,
+      "id": 108,
+      "rotation": 0,
+      "flipH": false,
+      "flipV": false
+    },
+    {
+      "type": "wire",
+      "routing": "auto",
+      "start": {
+        "x": 680,
+        "y": 720
+      },
+      "end": {
+        "x": 680,
+        "y": 740,
+        "ownerId": 108,
+        "ownerType": "gnd",
+        "terminalIndex": 0,
+        "dir": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "points": [
+        {
+          "x": 680,
+          "y": 720
+        },
+        {
+          "x": 680,
+          "y": 740,
+          "ownerId": 108,
+          "ownerType": "gnd",
+          "terminalIndex": 0,
+          "dir": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "id": 109
+    }
+  ],
+  "nextId": 110,
+  "viewport": {
+    "x": 80,
+    "y": 80,
+    "zoom": 1
+  }
+}
